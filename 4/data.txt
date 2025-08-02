@@ -1,0 +1,10 @@
+45. فرزانه,name = line.strip(),19.75
+50. ژیلا,if name:,19.5
+10. یاسمین,name = line.strip(),18.75
+48. صبا,with open('first.txt', encoding='utf-8') as f:,19.0
+13. کامیار,lastname = [],18.75
+36. آتیه,lastname.append(name),17.0
+4. نیما,lastname = [],19.0
+30. سیاوش,lastname.append(name),19.25
+44. نسیم,for line in f:,16.0
+31. رها,lastname.append(name),16.0
