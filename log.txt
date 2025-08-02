@@ -1,0 +1,7 @@
+2025/46/07/30/2514/46/25ERRORloadcannot access local variable 'date' where it is not associated with a value
+2025/48/07/30/2514/48/55ERRORloadcannot access local variable 'date' where it is not associated with a value
+2025/49/07/30/2514/49/05ERRORaddcannot access local variable 'date' where it is not associated with a value
+2025-07-30 15:41:44 INFO <save> 
+2025-07-30 15:41:30 INFO <add> the contact has been saved.
+2025-07-30 15:41:48 INFO <view> 
+2025-07-30 15:41:28 ERROR <menu> log.<locals>.inner() got an unexpected keyword argument 'view_only'
